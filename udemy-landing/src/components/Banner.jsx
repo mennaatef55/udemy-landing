@@ -28,7 +28,7 @@ const bannerStyles = {
     height: "420px",
     borderRadius: "20px",
     padding: "0 50px",
-    background: "#00000010", // optional subtle background
+    background: "#00000010", 
     overflow: "hidden",
     marginBottom: "50px",
   },
